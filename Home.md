@@ -47,8 +47,4 @@
 ## Example with Energia
 
 - if PUSH1 is pressed the RED LED light, otherwise not
-`     
-    This is
-    a three
-    line code block
-`
+- @ repo
